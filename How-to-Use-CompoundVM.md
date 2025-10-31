@@ -24,18 +24,7 @@ CompoundVM is an optimized JDK (Java Development Kit) developed by ByteDance for
 - Minimum Java version: JDK 8 (jdk8u372)
 - Sufficient permissions to install software
 
-### Download
-
-Visit the [CompoundVM Releases](https://github.com/bytedance/CompoundVM/releases) page. The latest release is **CompoundVM 8.0.2** (tag: `cvm-8.0.2`).  
-Binary files available:
-- `CompoundVM_8.0.2_linux_x64.tar.gz` (Bundled JDK 8 with JVM 17 enabled)
-- `CompoundVM_8.0.2_linux_aarch64.tar.gz` (Bundled JDK 8 for aarch64)
-- `CompoundVM_8.0.2_jvm_patch_linux_x64.tar.gz` (Performance pack for existing JDK 8, x64)
-- `CompoundVM_8.0.2_jvm_patch_linux_aarch64.tar.gz` (Performance pack for existing JDK 8, aarch64)
-
-### Installation Options
-
-**Option 1: Use Bundled JDK 8 with JVM 17**
+### Option 1: Use Bundled JDK 8 with JVM 17
 
 Extract the archive and set up JAVA_HOME:
 
@@ -45,13 +34,37 @@ export JAVA_HOME=$(pwd)/CompoundVM_8.0.2_linux_x64
 export PATH=$JAVA_HOME/bin:$PATH
 ```
 
-**Option 2: Patch Your Existing JDK 8**
+### Option 2: Patch Your Existing JDK 8
 
 Extract the patch into your JDK 8 directory:
 
 ```bash
 tar xzf CompoundVM_8.0.2_jvm_patch_linux_x64.tar.gz -C /path/to/jdk8
 ```
+
+### Option 3: Build from Source
+
+Recommended GCC version: 8.x, 9.x.
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/bytedance/CompoundVM.git
+   cd CompoundVM
+   ```
+2. Build CompoundVM:
+   ```bash
+   make -f cvm.mk cvm8
+   ```
+   For more build options, run:
+   ```bash
+   make -f cvm.mk help
+   ```
+3. After installation, verify with:
+   ```bash
+   output/CompoundVM_8.1.0_linux_x64//bin/java -version
+   output/CompoundVM_8.1.0_linux_x64//bin/java -server17 -version
+   ```
+   You should see output indicating JVM 17 is enabled on JDK 8.
 
 ---
 
@@ -61,7 +74,7 @@ CompoundVM supports **two modes of operation**:
 
 ### 1. Standard Mode (JDK8 Compatible)
 
-This mode behaves identically to standard JDK8.  
+Behaves identically to standard JDK8.  
 Example usage:
 
 ```bash
@@ -143,6 +156,9 @@ CompoundVM is designed to be compatible with most Java applications. Use it as a
 - **Native Libraries:**  
   CompoundVM can load native libraries written in C, C++, and Assembly.
 
+- **Implicitly activate JVM17+JDK8 by default:**  
+  Set environment variable `JAVA_OPTIONS=-server17`.
+
 ---
 
 ## Troubleshooting
@@ -169,8 +185,7 @@ A: Add `-server17` as the first option in your `java` command.
 
 - [GitHub Issues](https://github.com/bytedance/CompoundVM/issues)
 - [Discussion Forum](link-to-discussion-forum)
-- [Contact Maintainers](link-to-contact-info)
+-  Contact Maintainers
 
----
-
-> For more details, refer to the [official documentation](link-to-official-docs).
+Scan QR code to join the WeChat discussion group:
+![qr](https://github.com/bytedance/CompoundVM/raw/main/cvm/conf/wechat-group.png)
