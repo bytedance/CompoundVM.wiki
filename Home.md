@@ -18,6 +18,6 @@ While independent evolution brings flexibility, it introduces several maintenanc
 
 ### The CompoundVM Project
 
-> **CompoundVM is built on the principle of enabling modern JVMs to run on established JDK class libraries, inspired by proven industry precedents. However, this approach is not universally suitable. We do not recommend blindly adopting decoupled JVM/class library maintenance. Users should carefully evaluate compatibility, supportability, and testing requirements for their specific scenarios. CompoundVM is best suited for environments where legacy APIs must be preserved, but runtime performance and features need to be modernized.**
+**CompoundVM** is built on the principle of enabling modern JVMs to run on established JDK class libraries, inspired by proven industry precedents. However, this approach is not universally suitable. We do not recommend blindly adopting decoupled JVM/class library maintenance. Users should carefully evaluate compatibility, supportability, and testing requirements for their specific scenarios. CompoundVM is best suited for environments where legacy APIs must be preserved, but runtime performance and features need to be modernized.
 
 Explore the Wiki to learn more about installation, usage modes, and development practices with CompoundVM.
