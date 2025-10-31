@@ -21,7 +21,6 @@ CompoundVM is an optimized JDK (Java Development Kit) developed by ByteDance for
 ### Prerequisites
 
 - Supported OS: Linux (x64 and aarch64)
-- Minimum Java version: JDK 8 (jdk8u372)
 - Sufficient permissions to install software
 
 ### Option 1: Use Bundled JDK 8 with JVM 17
