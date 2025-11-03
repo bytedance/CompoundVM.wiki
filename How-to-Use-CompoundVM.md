@@ -186,5 +186,5 @@ A: Add `-server17` as the first option in your `java` command.
 - [Discussion Forum](link-to-discussion-forum)
 -  Contact Maintainers
 
-Scan QR code to join the WeChat discussion group:
-![qr](https://github.com/bytedance/CompoundVM/raw/main/cvm/conf/wechat-group.png)
+Scan QR code to join the WeChat discussion group:  
+![qr](https://github.com/bytedance/CompoundVM/blob/jdk17u-target8/cvm/conf/wechat-group.png?raw=true)
