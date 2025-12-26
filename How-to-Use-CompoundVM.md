@@ -23,6 +23,11 @@ CompoundVM is an optimized JDK (Java Development Kit) developed by ByteDance for
 - Supported OS: Linux (x64 and aarch64)
 - Sufficient permissions to install software
 
+### Version
+
+CompoundVM project has supported both JVM 17 and JVM 25 on JDK 8. The release versioning follows the format: 
+`{JDK_VERSION}.{JVM_VERSION}.x`. For example, [CompoundVM 8.25.0](https://github.com/bytedance/CompoundVM/releases/tag/cvm-8.25.0) is the first release which runs JVM 25 on JDK 8. Other existing historical releases numbered 8.0.x (which run JVM 17 on JDK 8) will be renamed to 8.17.x in future updates.
+
 ### Option 1: Use Bundled JDK 8 with JVM 17
 
 Extract the archive and set up JAVA_HOME:
